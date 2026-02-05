@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login</title>
+    <style>
+        body 
+		{
+            font-family: Times New Roman;
+            background-color: #ffe4e1;
+        }
+        .box 
+		{
+            width: 300px;
+            margin: 120px auto;
+            padding: 20px;
+            background: Plum;
+            border-radius: 6px;
+            box-shadow: 0 0 10px gray;
+            text-align: center;
+        }
+        input 
+		{
+            width: 90%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        button 
+		{
+            width: 95%;
+            padding: 8px;
+            background-color: #663399;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover 
+		{
+            background-color: #663399;
+        }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>Login</h2>
+    <input type="text" id="user" placeholder="Username">
+    <input type="password" id="pass" placeholder="Password">
+    <button onclick="checkLogin()">Login</button>
+</div>
+<script>
+    function checkLogin() 
+	{
+        var username = document.getElementById("user").value;
+        var password = document.getElementById("pass").value;
+
+        if (username == "" ) 
+		{
+            alert("USERNAME IS NOT ENTERED");
+        }
+		else if (password == "")
+		{
+		    alert("PLEASE ENTER PASSWORD");
+		}
+        else if (password.length < 6) {
+            alert("PASSWORD MUST CONTAIN AT LEAST 6 CHARACTERS");
+        }
+        else {
+            alert("Login Successful\nWelcome " + username);
+        }
+    }
+</script>
+</body>
+</html>
